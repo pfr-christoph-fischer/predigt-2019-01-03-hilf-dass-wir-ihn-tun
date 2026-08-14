@@ -10,7 +10,7 @@ summary: "\"Suche Frieden und jage ihm nach.\" lautet die Jahreslosung für 2019
 source: pfarrplaner
 source_id: "129@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Hilf, dass wir ihn tun\"."
-audio: audio.mp3
+audio: hilf-dass-wir-ihn-tun.mp3
 audio_duration: "15:37"
 legacy_id: 129
 events:
